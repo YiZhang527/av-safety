@@ -1,0 +1,1931 @@
+﻿IncidentID,PartyNumber,PartyType,VehicleMake,VehicleModel,VehicleYear,DamageSeverity
+1,1,AV Test Vehicle,Audi,SQ5,2014,
+1,2,Other Vehicle,Honda,Civic,2012,
+2,1,AV Test Vehicle,Lexus,RX450H,2012,
+2,2,Other Vehicle,Audi,S6,2015,
+3,1,AV Test Vehicle,Lexus,RX450H,2011,Minor
+3,2,Other Vehicle,BMW,3 Series,2011,None
+4,1,AV Test Vehicle,Lexus,RX450H,2012,None
+4,2,Other Vehicle,Toyota,Camry,2000,None
+5,1,AV Test Vehicle,Lexus,RX450H,2011,Minor
+5,2,Other Vehicle,Ford ,Expedition,2003,None
+6,1,AV Test Vehicle,Lexus,RX450H,2011,None
+6,2,Other Vehicle,Honda,Accord,2008,None
+7,1,AV Test Vehicle,Lexus,RX450H,2012,Minor
+7,2,Other Vehicle,Mazda,2,2013,Minor
+8,1,AV Test Vehicle,Lexus,RX450H,2011,Minor
+8,2,Other Vehicle,Nissan,Altima,2010,Severe
+9,1,AV Test Vehicle,Lexus,RX450H,2011,Minor
+9,2,Other Vehicle,Tesla,S,2013,Moderate
+10,1,AV Test Vehicle,Lexus,RX450H,2012,Minor
+10,2,Other Vehicle,BMW,328i,2000,Minor
+11,1,AV Test Vehicle,Nissan,Leaf,2012,Minor
+11,2,Other Vehicle,Toyota,Prius,,Minor
+12,1,AV Test Vehicle,Lexus,RX450H,2012,
+12,2,Other Vehicle,Newflyer Bus,2300,2002,
+13,1,AV Test Vehicle,Lexus,RX450H,2012,None
+13,2,Other Vehicle,Lexus,LS400,1999,Minor
+14,1,AV Test Vehicle,GOOGLE,SELF DRIVING CAR,2015,
+14,2,Other Vehicle,Toyota,Prius,2015,
+15,1,AV Test Vehicle,GOOGLE,SELF DRIVING CAR,2015,Minor
+16,1,AV Test Vehicle,Nissan,Leaf,2010,None
+16,2,Other Vehicle,Chevrolet,Cobalt,2010,Minor
+17,1,AV Test Vehicle,GOOGLE,SELF DRIVING CAR,2015,Minor
+17,2,Other Vehicle,Mitsubishi,,,
+18,1,AV Test Vehicle,GOOGLE,SELF DRIVING CAR,2015,Minor
+18,2,Other Vehicle,BMW,325i,2005,None
+19,1,AV Test Vehicle,GOOGLE,SELF DRIVING CAR,2015,Moderate
+19,2,Other Vehicle,Volkswagen,,2009,Minor
+20,1,AV Test Vehicle,GOOGLE,SELF DRIVING CAR,2015,Moderate
+20,2,Other Vehicle,Ford,Taurus,2011,Minor
+21,1,AV Test Vehicle,GOOGLE,SELF DRIVING CAR,2015,Minor
+21,2,Other Vehicle,Nissan,Versa,2014,Moderate
+22,1,AV Test Vehicle,Lexus,RX450H,2011,Severe
+22,2,Other Vehicle,Mercedes,Sprinter,2004,Severe
+23,1,AV Test Vehicle,GOOGLE,SELF DRIVING CAR,2015,Minor
+23,2,Other Vehicle,Toyota,Prius,2015,Minor
+24,1,AV Test Vehicle,Lexus,RX450H,2011,
+24,2,Other Vehicle,Toyota,Corolla,1997,
+25,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+25,2,Other Vehicle,Subaru,Forester,2010,Minor
+25,3,Other Vehicle,,,,
+26,1,AV Test Vehicle,Chevrolet,Bolt,2016,Minor
+26,2,Other Vehicle,Mercedes,ML350,2015,Minor
+27,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+27,2,Other Vehicle,Ford,F250,2016,Minor
+28,1,AV Test Vehicle,Lexus,RX450H,2012,Minor
+28,2,Other Vehicle,Toyota,Camry,2002,Minor
+29,1,AV Test Vehicle,Lexus,RX450H,2011,
+29,2,Other Vehicle,,,,
+30,1,AV Test Vehicle,VOLVO,XC90,2017,
+30,2,Other Vehicle,Toyota,Tacoma,2008,
+31,1,AV Test Vehicle,VOLVO,XC90,2017,
+31,2,Other Vehicle,Toyota,Rav4,2014,
+32,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+32,2,Other Vehicle,,,,
+32,3,Bicyclist,,,,
+33,1,AV Test Vehicle,Chevrolet,Bolt,2016,
+33,2,Other Vehicle,Dodge,Caravan,2007,
+34,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+34,2,Other Vehicle,Ford,Transit,,
+35,1,AV Test Vehicle,Chevrolet,Bolt,2016,
+35,2,Other Vehicle,Chevrolet,Silverado,1999,
+36,1,AV Test Vehicle,VOLVO,XC90,2017,Minor
+36,2,Other Vehicle,Toyota,Tacoma,2017,
+37,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+37,2,Other Vehicle,Honda,Odyssey,2006,Minor
+38,1,AV Test Vehicle,Chevrolet,Bolt,2016,
+38,2,Other Vehicle,Ford,Explorer,2005,
+39,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+39,2,Other Vehicle,Dodge,Charger,,
+40,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+40,2,Other Vehicle,BMW,633 CSI,1984,
+41,1,AV Test Vehicle,Chevrolet,Bolt,2016,
+41,2,Other Vehicle,Ford,Ranger,2004,
+42,1,AV Test Vehicle,Chevrolet,Bolt,2016,
+42,2,Other Vehicle,Volvo,V40,2002,
+43,1,AV Test Vehicle,TOYOTA ,UT,2016,
+43,2,Other Vehicle,Nissan,Altima,2017,
+44,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+44,2,Other Vehicle,Honda,Accord,2010,
+45,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+45,2,Other Vehicle,Toyota,Corolla,2002,
+46,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+46,2,Other Vehicle,Ford,F250,2001,
+47,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+47,2,Other Vehicle,Mazda,Protégé,2002,
+48,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+48,2,Other Vehicle,Subaru,Impreza,2013,
+49,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+49,2,Other Vehicle,Toyota,,,
+50,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+50,2,Other Vehicle,Honda,Accord,2015,
+51,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+51,2,Other Vehicle,Toyota,Camry,2011,
+52,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+52,2,Motorcycle,Honda,S90,1996,
+53,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+54,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+54,2,Other Vehicle,Isuzu,NPR,2017,
+55,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,
+55,2,Other Vehicle,Hyundai,Accent,2016,
+56,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+56,2,Other Vehicle,,,,
+56,3,Pedestrian,,,,
+57,1,AV Test Vehicle,NISSAN,NV200,2017,
+58,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+58,2,Other Vehicle,,,,
+59,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+59,2,Other Vehicle,Hyundai,Accent,2017,
+60,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+60,2,Other Vehicle,Mercedes,E320,,
+61,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+61,2,Other Vehicle,,,,
+62,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+62,2,Other Vehicle,Honda ,Civic,2014,
+63,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+63,2,Other Vehicle,Toyota,Prius,,
+64,1,AV Test Vehicle,Chevrolet,Bolt,2017,
+64,2,Other Vehicle,BMW,X5M,2017,
+65,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+65,2,Motorcycle,Genuine,Scooter,2009,
+66,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+66,2,Other Vehicle,Mercedes,ML 350,,
+67,1,AV Test Vehicle,Chevrolet,Bolt,2017,Moderate
+67,2,Other Vehicle,,,,
+68,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+68,2,Other Vehicle,Toyota ,Highlander,2007,
+69,1,AV Test Vehicle,LINC,MKZ,2017,Minor
+69,2,Other Vehicle,Honda,Civic,2008,Minor
+70,1,AV Test Vehicle,Chevrolet,Bolt,2017,Moderate
+70,2,Other Vehicle,BMW,328i,2015,
+71,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+71,2,Other Vehicle,Lexus,,,Minor
+72,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+72,2,Other Vehicle,Ford,Transit 250,2016,
+73,1,AV Test Vehicle,Chevrolet,Bolt,2017,Moderate
+73,2,Other Vehicle,Honda,Accord,1999,
+74,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+74,2,Other Vehicle,Chevrolet,Bolt,2017,Minor
+75,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Moderate
+76,1,AV Test Vehicle,LINC,MKZ,2017,Minor
+76,2,Other Vehicle,Toyota,Lexus ES,1997,
+77,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+77,2,Pedestrian,,,,
+78,1,AV Test Vehicle,Chevrolet,Bolt,2017,Moderate
+78,2,Other Vehicle,Honda,Civic,1996,
+79,1,AV Test Vehicle,Chevrolet,Bolt,2017,Moderate
+79,2,Other Vehicle,Toyota,Lexus RX,2001,
+80,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+80,2,Pedestrian,,,,
+81,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+81,2,Other Vehicle,Toyota,Highlander,2011,
+82,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+82,2,Other Vehicle,Lexus,,,
+83,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+83,2,Other Vehicle,Toyota,Corolla,2016,Minor
+84,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+84,2,Other Vehicle,Mazda,5,2010,
+85,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+85,2,Other Vehicle,VW,Passat,2013,
+86,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+86,2,Other Vehicle,Jeep,Cherokee,1993,
+87,1,AV Test Vehicle,LEXUS,LS 600H L,2016,Severe
+87,2,Other Vehicle,Toyota,Prius,2005,
+87,3,Other Vehicle,,,,
+88,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+88,2,Motorcycle,Kawasaki,Ninja 300,2013,
+89,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+89,2,Other Vehicle,Nissan,Armada,2004,Minor
+90,1,AV Test Vehicle,TOYOTA ,UT,2016,Minor
+90,2,Other Vehicle,Honda,Civic,2004,Minor
+91,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+91,2,Other Vehicle,BMW,,,
+92,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+92,2,Other Vehicle,Ford,Escape,2010,Minor
+93,1,AV Test Vehicle,LEXUS,RX450h,2016,Moderate
+93,2,Other Vehicle,Nissan,Leaf,2016,
+94,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+94,2,Other Vehicle,Isuzu,Rodeo S,1998,
+95,1,AV Test Vehicle,TOYOTA ,UT,2016,Minor
+95,2,Other Vehicle,Bus,,,
+96,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+96,2,Other Vehicle,Cadillac,Seville,1997,
+97,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+97,2,Other Vehicle,Audi,A4,,
+98,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+98,2,Other Vehicle,Nissan,Frontier,2004,Minor
+99,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+99,2,Other Vehicle,Toyota,Corolla,2006,Minor
+100,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+100,2,Other Vehicle,Isuzu,05472Z1,,Minor
+101,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+101,2,Other Vehicle,Toyota,Highlander,2018,
+102,1,AV Test Vehicle,TOYOTA ,UT,2016,
+102,2,Other Vehicle,,,,
+102,3,Bicyclist,,,,
+103,1,AV Test Vehicle,TOYOTA ,UT,2016,Minor
+103,2,Other Vehicle,Honda,Accord,,
+104,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+104,2,Other Vehicle,Toyota,Sienna,2000,
+105,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+105,2,Other Vehicle,Toyota ,Camry,2017,Minor
+106,1,AV Test Vehicle,LEXUS,RX450h,2017,Minor
+106,2,Other Vehicle,Toyota,Camry,,Minor
+107,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+107,2,Motorcycle,Honda ,Rebel,2007,
+108,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Moderate
+108,2,Other Vehicle,Nissan,Altima,2005,Moderate
+109,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+109,2,Motorcycle,,,,
+110,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+110,2,Other Vehicle,Honda,Civic,2012,
+111,1,AV Test Vehicle,LINC,MKZ,2017,Minor
+111,2,Other Vehicle,BMW,528i,2000,
+112,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+112,2,Other Vehicle,,,,
+112,3,Bicyclist,,,,
+113,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+113,2,Other Vehicle,Toyota ,Celica,1994,Minor
+114,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+114,2,Other Vehicle,Toyota,Prius,2005,Minor
+115,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+116,1,AV Test Vehicle,Chevrolet,Bolt,2016,Moderate
+116,2,Motorcycle,Honda,CB300F,2016,
+117,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+117,2,Other Vehicle,Jeep,,2016,
+118,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+118,2,Other Vehicle,Volkswagen,Jetta,2012,Minor
+119,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,
+119,2,Other Vehicle,Infinity,M35,2006,
+120,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+120,2,Other Vehicle,BMW,328i,2008,
+121,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+121,2,Other Vehicle,Hyundai,Elantra,2003,None
+122,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+122,2,Other Vehicle,Gililig,Bus,2001,
+123,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+123,2,Other Vehicle,Honda,Accord,,
+124,1,AV Test Vehicle,CHRYS,PACIFICA,2017,
+124,2,Other Vehicle,,,,
+124,3,Bicyclist,,,,
+125,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+126,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+126,2,Motorcycle,Scooter,PCX150,2018,
+127,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+127,2,Other Vehicle,Toyota,Prius,2007,
+128,1,AV Test Vehicle,LINC,MKZ,2017,Moderate
+128,2,Other Vehicle,Honda,CRV,2004,Minor
+129,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+129,2,Other Vehicle,Toyota,Rav 4,2014,Minor
+130,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+130,2,Other Vehicle,Lexus,IS250,2007,Minor
+131,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+131,2,Other Vehicle,Chevrolet,Traverse,,
+132,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+132,2,Other Vehicle,Toyota,Celica,,
+133,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Severe
+133,2,Other Vehicle,Mazda,3,2011,Severe
+134,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+134,2,Other Vehicle,Dodge,Sprinter,2006,
+135,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+135,2,Other Vehicle,Audi,,,
+136,1,AV Test Vehicle,FORD,FUSION,2017,Minor
+136,2,Other Vehicle,Mercedes,E Class,2006,Minor
+137,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+137,2,Other Vehicle,Ford,C-Max,2013,
+138,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+138,2,Other Vehicle,Toyota,Prius,2011,
+139,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+139,2,Other Vehicle,Scion ,XA,2006,Minor
+140,1,AV Test Vehicle,FORD,FUSION,2018,Minor
+140,2,Other Vehicle,Mazda,CX-5,2016,Minor
+141,1,AV Test Vehicle,FORD,FUSION,2018,Minor
+141,2,Other Vehicle,Audi,A4,,Minor
+142,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+142,2,Other Vehicle,Honda,Clarity,2017,
+143,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+143,2,Motorcycle,,,,
+144,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+144,2,Other Vehicle,Honda,Ridgline,,Moderate
+144,3,Other Vehicle,,,,
+145,1,AV Test Vehicle,Chevrolet,Bolt,2019,None
+145,2,Bicyclist,,,,
+146,1,AV Test Vehicle,FORD,FUSION,2018,Minor
+146,2,Other Vehicle,Toyota,Prius,2015,
+147,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+147,2,Other Vehicle,Chevrolet,Bolt,2019,
+147,3,Pedestrian,,,,
+148,1,AV Test Vehicle,Chevrolet,Bolt,2019,None
+148,2,Other Vehicle,Volkswagen,Jetta,,
+149,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+149,2,Skateboarder,,,,
+150,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+150,2,Other Vehicle,Cadillac,,,
+151,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+151,2,Motorcycle,,,,
+152,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+152,2,Other Vehicle,Mazda,,2013,
+153,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+153,2,Other Vehicle,Mazda,B2300,1997,Minor
+154,1,AV Test Vehicle,Chevrolet,Bolt,2019,
+154,2,Other Vehicle,Mazda,3 SW S,2010,
+155,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+155,2,Other Vehicle,Hyundai,Elantra,2017,
+156,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+156,2,Other Vehicle,Lexus,IS350,2015,
+157,1,AV Test Vehicle,FORD,FUSION,2019,Minor
+157,2,Other Vehicle,Ford,Fusion,2017,
+158,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+158,2,Other Vehicle,Honda,Civic,,
+159,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+159,2,Other Vehicle,Audi,AA,2014,
+160,1,AV Test Vehicle,Chevrolet,Bolt,2019,Moderate
+160,2,Other Vehicle,,E-150 Van,2002,
+161,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+161,2,Other Vehicle,Dodge,Journey,2019,
+162,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,None
+162,2,Other Vehicle,,,,
+162,3,Bicyclist,,,,
+163,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+163,2,Other Vehicle,Honda,Accord,,
+164,1,AV Test Vehicle,Chevrolet,Bolt,2020,Moderate
+164,2,Other Vehicle,,,,
+165,1,AV Test Vehicle,TOYOTA ,UT,2016,None
+165,2,Other Vehicle,,,,
+165,3,Bicyclist,,,,
+166,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+166,2,Other Vehicle,Mercedes-Benz,,2012,
+167,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+167,2,Other Vehicle,Hyundai,,,
+168,1,AV Test Vehicle,Chevrolet,Bolt,2019,Minor
+168,2,Other Vehicle,,,,
+169,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+169,2,Other Vehicle,Chrysler,Town & Country,2016,
+170,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+170,2,Other Vehicle,Toyota,,,
+171,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+171,2,Other Vehicle,BMW,633CSI,1984,
+172,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+172,2,Other Vehicle,Toyota,86,2018,
+173,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+173,2,Other Vehicle,Chevrolet,Suburban K1500,2001,
+174,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+174,2,Other Vehicle,Toyota,Yaris,2015,
+175,1,AV Test Vehicle,Chevrolet,Bolt,2020,Moderate
+175,2,Other Vehicle,Ford,Explorer,,
+176,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+176,2,Other Vehicle,Buick,LeSabre,,
+177,1,AV Test Vehicle,Chevrolet,Bolt,2020,Moderate
+177,2,Other Vehicle,Toyota,4Runner,2017,
+178,1,AV Test Vehicle,LINC,MKZ,2018,Minor
+178,2,Other Vehicle,Honda,Civic LX,2011,
+179,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+179,2,Other Vehicle,Toyota,Sienna,,
+180,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+180,2,Other Vehicle,Toyota,RAV4,2012,
+181,1,AV Test Vehicle,TOYOTA ,UT,2016,Minor
+181,2,Other Vehicle,,Pickup Truck,,
+182,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+182,2,Other Vehicle,Ford,Fiesta,2018,
+183,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+183,2,Other Vehicle,Subaru,Outback,2018,Minor
+184,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+184,2,Bicyclist,,,,
+185,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+185,2,Other Vehicle,Ford,Taurus,2000,
+186,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+186,2,Other Vehicle,Subaru,Forester,2016,Minor
+187,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+187,2,Other Vehicle,Nissan,Sentra,2009,Minor
+188,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+188,2,Other Vehicle,Chevrolet,,,
+189,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+189,2,Other Vehicle,,,,
+189,3,Scooterist,,,,
+190,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+190,2,Motorcycle,Vespa,,,
+191,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+191,2,Other Vehicle,Subaru,Forester,2005,
+192,1,AV Test Vehicle,LEXUS,RX450h,2017,Minor
+192,2,Other Vehicle,Toyota,Corolla,2019,Minor
+193,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+193,2,Other Vehicle,Hyundai,Ioniq,2019,Minor
+194,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+194,2,Other Vehicle,,,,
+194,3,Bicyclist,,,,
+195,1,AV Test Vehicle,TOYOTA,PRIUS,2010,Minor
+195,2,Other Vehicle,Honda,CRV,2007,
+196,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+196,2,Other Vehicle,,,,
+196,3,Scooterist,,,,
+197,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+197,2,Other Vehicle,Toyota,Sienna,,
+198,1,AV Test Vehicle,TOYOTA ,UT,2016,None
+198,2,Other Vehicle,Genze,2.0f,,
+198,3,Scooterist,,,,
+199,1,AV Test Vehicle,Toyota,Highland,2016,None
+199,2,Other Vehicle,BMW,328 IX,2011,
+200,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+200,2,Other Vehicle,Mazda,,,
+201,1,AV Test Vehicle,GOOGLE,SELF DRIVING CAR,2015,Minor
+201,2,Other Vehicle,Mercedes,Sprinter,2014,Minor
+202,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+202,2,Other Vehicle,,,,None
+202,3,Bicyclist,,,,
+203,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+203,2,Other Vehicle,Kia,Sportage,2016,Minor
+204,1,AV Test Vehicle,Chevrolet,Bolt,2017,Minor
+204,2,Other Vehicle,Toyota,Avalon,2014,
+205,1,AV Test Vehicle,LINC,MKZ,2018,Minor
+205,2,Other Vehicle,Tesla,Model 3,,
+206,1,AV Test Vehicle,Chevrolet,Bolt,2020,Moderate
+206,2,Other Vehicle,Isuzu,NPR,2000,
+207,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+207,2,Other Vehicle,Nissan,NV200 S,2019,Minor
+208,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+208,2,Other Vehicle,Toyota,Prius,2012,Minor
+209,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+209,2,Other Vehicle,Toyota,Prius,2010,Minor
+210,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+210,2,Other Vehicle,BMW,X3,2018,Minor
+211,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+211,2,Other Vehicle,Tesla,Model X,,
+212,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+212,2,Other Vehicle,Honda,Accord,2007,
+213,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+213,2,Other Vehicle,Honda,Civic,2006,
+214,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+214,2,Bicyclist,,,,
+215,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+215,2,Other Vehicle,Toyota,Prius,2010,
+216,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+216,2,Other Vehicle,Honda,Accord,2018,
+217,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+217,2,Other Vehicle,Porsche,Panamera,,
+218,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+218,2,Other Vehicle,BMW,535i,2015,
+219,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+219,2,Other Vehicle,,,,
+220,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+220,2,Other Vehicle,,,,
+220,3,Scooterist,,,,
+221,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+221,2,Motorcycle,Yamaha,YZF-R3,2016,
+221,3,Other Vehicle,,,,
+222,1,AV Test Vehicle,Chevrolet,Bolt,2020,Moderate
+222,2,Other Vehicle,Volkswagen,Tiguan,,
+223,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+223,2,Other Vehicle,Lexus,RX350,2015,
+224,1,AV Test Vehicle,FORD,FUSION,2018,Minor
+224,2,Other Vehicle,Subaru,Outback,2019,
+225,1,AV Test Vehicle,TOYOTA,Highlander,2016,Moderate
+225,2,Other Vehicle,Infiniti,M35,,
+226,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+226,2,Other Vehicle,Ford,Ranger,1999,
+227,1,AV Test Vehicle,Chevrolet,Bolt,2020,Moderate
+227,2,Other Vehicle,Audi,Q4,2014,
+228,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+228,2,Other Vehicle,Subaru,Outback,2016,
+229,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+229,2,Other Vehicle,Audi,Q5,2018,
+230,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+230,2,Other Vehicle,Toyota,Sienna,2015,
+231,1,AV Test Vehicle,TOYOTA,Highlander,2016,Moderate
+231,2,Other Vehicle,Ford,,2014,
+232,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Moderate
+232,2,Other Vehicle,Honda,Civic LX,2017,
+233,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+233,2,Other Vehicle,,Bus,,
+234,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+234,2,Other Vehicle,Ford,Econoline,1998,
+235,1,AV Test Vehicle,TOYOTA ,UT,2016,Moderate
+235,2,Other Vehicle,BMW,328ci,2000,
+236,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+236,2,Other Vehicle,Chevrolet,,,
+237,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,None
+237,2,Other Vehicle,Toyota,Camry,2011,
+238,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+238,2,Other Vehicle,,,,
+239,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+240,1,AV Test Vehicle,LINC,MKZ,2017,None
+240,2,Other Vehicle,Jeep,Wrangler,1995,
+241,1,AV Test Vehicle,Toyota,Highlander,2016,Minor
+241,2,Other Vehicle,,,,
+242,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+242,2,Other Vehicle,Freightliner,,2008,
+243,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+243,2,Other Vehicle,Audi,,2007,
+244,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+245,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+245,2,Other Vehicle,Honda,,2015,
+246,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+246,2,Other Vehicle,Ford,,2008,
+247,1,AV Test Vehicle,Chevrolet,Bolt,2020,None
+247,2,Other Vehicle,Lexus,,2002,
+248,1,AV Test Vehicle,Chevrolet,Bolt,2020,Moderate
+248,2,Other Vehicle,Lexus,,2010,
+249,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+249,2,Other Vehicle,Chevrolet,Equinox,2019,
+250,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+250,2,Other Vehicle,Honda,Odyssey,2008,
+251,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+251,2,Other Vehicle,Kia,Soul,2011,
+252,1,AV Test Vehicle,Toyota,Highlander,2016,Moderate
+252,2,Other Vehicle,Honda,CR-V EX,2012,
+253,1,AV Test Vehicle,Toyota,Highlander,2016,Minor
+253,2,Other Vehicle,,,,
+254,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Moderate
+254,2,Other Vehicle,Mercedes-Benz,C300,2016,
+255,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+255,2,Other Vehicle,Honda,Odyssey,,
+256,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+256,2,Other Vehicle,Mercedes-Benz,C300,2015,
+257,1,AV Test Vehicle,Hyundai,Kona,2019,Moderate
+257,2,Other Vehicle,Ford,Mustang,2011,Minor
+258,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+258,2,Other Vehicle,Chevrolet,Astro,,
+259,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+259,2,Other Vehicle,Dodge,Dakota,2001,Minor
+260,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+261,1,AV Test Vehicle,Toyota,Highlander,2016,Minor
+261,2,Other Vehicle,,,,None
+262,1,AV Test Vehicle,,,2020,Minor
+262,2,Other Vehicle,Toyota,Tacoma,2017,None
+263,1,AV Test Vehicle,Chevrolet,Bolt,2020,Moderate
+263,2,Other Vehicle,Toyota,Corolla,2019,None
+264,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+264,2,Other Vehicle,Honda,Accord,2017,None
+265,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+266,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+266,2,Other Vehicle,Mercedes,GLC 300,2016,Minor
+267,1,AV Test Vehicle,Toyota,Highland,2016,None
+267,2,Other Vehicle,Mazda,,2016,None
+268,1,AV Test Vehicle,Chevrolet,Bolt,2020,Moderate
+268,2,Other Vehicle,Chevrolet ,Impala,2010,Moderate
+269,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+269,2,Other Vehicle,GMC ,Truck,,None
+270,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+270,2,Other Vehicle,Subaru ,Outback,2007,
+271,1,AV Test Vehicle,Chevrolet,Bolt,2020,Minor
+271,2,Other Vehicle,Honda ,Civic,2014,
+272,1,AV Test Vehicle,Chrysler,Pacifica Hybrid,2017,Minor
+272,2,Other Vehicle,GMC ,Yukon,2000,Minor
+273,1,AV Test Vehicle,TOYOTA,Highlander,2016,None
+273,2,Other Vehicle,Chevrolet ,Spark,2017,
+274,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+274,2,Other Vehicle,Ford,,2013,
+275,1,AV Test Vehicle,FORD,FUSION,2019,Minor
+275,2,Other Vehicle,Chevrolet,,2018,None
+276,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+277,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Severe
+277,2,Other Vehicle,Ford,F150,2010,
+278,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+278,2,Other Vehicle,Volvo,S60,2013,
+279,1,AV Test Vehicle,Autonomous,,2020,Minor
+279,2,Skateboarder,,,,
+280,1,AV Test Vehicle,Autonomous,,2020,Minor
+280,2,Other Vehicle,Mazda,5,2013,
+281,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+281,2,Other Vehicle,Volvo,12S,1985,
+282,1,AV Test Vehicle,Hyundai,Kona,2019,Moderate
+282,2,Other Vehicle,Toyota,Camry,2001,
+283,1,AV Test Vehicle,Autonomous,,2020,Minor
+283,2,Skateboarder,,,,
+284,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,None
+284,2,Other Vehicle,Jaguar,F-Pace,,
+285,1,AV Test Vehicle,HYUNDAI,KONA EV,2020,Moderate
+285,2,Other Vehicle,Toyota,Corolla,2016,
+286,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+286,2,Other Vehicle,Toyota,Sienna,,
+287,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+287,2,Other Vehicle,Nissan,Sentra,,
+288,1,AV Test Vehicle,Autonomous,,2020,Moderate
+288,2,Other Vehicle,Subaru,,2015,
+289,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+289,2,Other Vehicle,,,,
+290,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+290,2,Other Vehicle,Honda,Civic,,
+291,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+291,2,Other Vehicle,Chrysler,300M,2001,
+292,1,AV Test Vehicle,Autonomous,,2020,Minor
+293,1,AV Test Vehicle,Autonomous,,2020,Minor
+293,2,Other Vehicle,BMW,740,2001,
+294,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+294,2,Other Vehicle,Toyota,Tundra,,
+295,1,AV Test Vehicle,JAGUAR,I-Pace,2021,Minor
+295,2,Other Vehicle,Honda,Civic,2016,
+296,1,AV Test Vehicle,Chrysler,Pacifica,2017,Minor
+296,2,Other Vehicle,Ford,F-250,,
+297,1,AV Test Vehicle,Autonomous,,2020,Minor
+297,2,Other Vehicle,GMC,Denali,,
+298,1,AV Test Vehicle,Autonomous,,2020,Minor
+298,2,Other Vehicle,Honda,Accord,,
+299,1,AV Test Vehicle,Autonomous,,2020,Minor
+299,2,Other Vehicle,Ford,Van,2015,
+300,1,AV Test Vehicle,JAGUAR,i-Pace,2021,Minor
+300,2,Other Vehicle,Honda,Civic,2010,
+301,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+301,2,Other Vehicle,Ford,Transit,2015,
+302,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+302,2,Other Vehicle,Honda,CR-V,2016,
+303,1,AV Test Vehicle,FORD,FUSION,2019,Moderate
+303,2,Other Vehicle,Toyota,,,
+304,1,AV Test Vehicle,Chrysler,Pacifica Hybrid,2017,Minor
+304,2,Other Vehicle,Nissan,Sentra,2010,
+305,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+305,2,Other Vehicle,Dodge,Ram,2019,
+306,1,AV Test Vehicle,Autonomous,Prius,2020,Minor
+306,2,Other Vehicle,Silverado,,2013,
+307,1,AV Test Vehicle,TOYOTA,Highlander,2016,None
+307,2,Other Vehicle,Ford,Fusion,2014,
+308,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+308,2,Other Vehicle,Chevrolet,Colorado,2017,
+309,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+309,2,Other Vehicle,Toyota,Sienna,2016,
+310,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+310,2,Other Vehicle,Honda,Fit,2016,
+311,1,AV Test Vehicle,CRUISE,AV,2020,Moderate
+312,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+312,2,Other Vehicle,Ford,Ranger,,
+313,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+313,2,Other Vehicle,BMW,328i,,
+314,1,AV Test Vehicle,Chrysler,Pacifica,2017,Minor
+314,2,Other Vehicle,Toyota,Prius,,
+315,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+315,2,Other Vehicle,,,,
+315,3,Bicyclist,,,,
+316,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+317,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+317,2,Other Vehicle,,,,
+317,3,Scooterist,,,,
+318,1,AV Test Vehicle,JAGUAR,I Pace,2021,Minor
+318,2,Other Vehicle,BMW,5-Series,,
+319,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+319,2,Other Vehicle,,,,
+320,1,AV Test Vehicle,Nissan,Leaf,2019,Moderate
+320,2,Other Vehicle,Mercedes-Benz,E300,2017,
+321,1,AV Test Vehicle,FORD,FUSION,2019,Minor
+321,2,Other Vehicle,Ford,,2014,
+322,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+322,2,Bicyclist,,,,
+323,1,AV Test Vehicle,TOYOTA,Highlander,2016,None
+323,2,Other Vehicle,,,2020,
+324,1,AV Test Vehicle,FORD,FUSION,2019,Minor
+324,2,Other Vehicle,Honda,CR-V,2013,
+325,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+325,2,Other Vehicle,Toyota,,2006,
+326,1,AV Test Vehicle,CHRYS,PACIFICA,2017,Minor
+326,2,Other Vehicle,Chevrolet,Express,2006,
+327,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+327,2,Other Vehicle,Nissan,Rouge,,
+328,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+328,2,Other Vehicle,Honda,Accord,,
+329,1,AV Test Vehicle,LINC,MKZ,2017,Minor
+329,2,Other Vehicle,Jeep,UT,2017,
+330,1,AV Test Vehicle,CRUISE,AV,2020,Moderate
+330,2,Other Vehicle,,,,
+330,3,Scooterist,,,,
+331,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+331,2,Bicyclist,,,,
+332,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+332,2,Other Vehicle,Toyota,Tundra,2013,
+333,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+333,2,Other Vehicle,Hyundai,Elantra,,
+334,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+334,2,Other Vehicle,Ford,Edge,2008,
+335,1,AV Test Vehicle,LEXUS,RX450h,2016,Minor
+335,2,Other Vehicle,Hyundai,,2016,
+336,1,AV Test Vehicle,LEXUS,RX450h,2016,Minor
+336,2,Other Vehicle,Subaru,Outback,2014,
+337,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+337,2,Other Vehicle,Nissan,,,
+338,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+338,2,Other Vehicle,Toyota,Corolla,,
+339,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+339,2,Other Vehicle,Toyota,,2003,
+340,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+340,2,Other Vehicle,,,,
+340,3,Bicyclist,,,,
+341,1,AV Test Vehicle,Autonomous,,2020,Minor
+341,2,Other Vehicle,Toyota,,1993,
+342,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+342,2,Other Vehicle,Toyota,Tacoma,2018,
+343,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+343,2,Other Vehicle,Toyota,Yaris,,
+344,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+344,2,Other Vehicle,Nissan,,,
+345,1,AV Test Vehicle,Toyota,Highlander,2016,Minor
+345,2,Other Vehicle,Chevrolet,,2019,
+346,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+346,2,Other Vehicle,Chevrolet,Astro,2000,
+347,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+347,2,Other Vehicle,,,,
+348,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+348,2,Other Vehicle,,,,
+349,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+349,2,Other Vehicle,Nissan,Maxima,2017,
+350,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Moderate
+350,2,Other Vehicle,Chrysler,300,,
+351,1,AV Test Vehicle,JAGUAR,I-Pace,2021,Severe
+351,2,Other Vehicle,Ford,,2018,
+352,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+352,2,Other Vehicle,Chevrolet,Bolt,2020,
+353,1,AV Test Vehicle,LEXUS,RX450h,2017,Minor
+354,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+354,2,Other Vehicle,Chevrolet,Blazer,2019,
+355,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+355,2,Other Vehicle,,,,
+356,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+356,2,Other Vehicle,,Unknown,,
+357,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+357,2,Other Vehicle,Mazda,3,,
+358,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+358,2,Other Vehicle,Kia,Optima,2014,
+359,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+359,2,Other Vehicle,Dodge,,2003,
+360,1,AV Test Vehicle,FORD,ESCAPE,2020,Minor
+360,2,Other Vehicle,Audi,,2015,
+361,1,AV Test Vehicle,Hyundai,Kona/EV,2021,Moderate
+362,1,AV Test Vehicle,Nissan,Leaf,2019,Minor
+362,2,Other Vehicle,BMW,CV,1999,
+363,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+363,2,Other Vehicle,Mercedes-Benz,C300,2010,
+364,1,AV Test Vehicle,LEXUS,RX450h,2016,None
+364,2,Other Vehicle,Plymouth,Voyager,,
+365,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+365,2,Other Vehicle,Audi,A5,2014,
+366,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+366,2,Other Vehicle,,,,
+367,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+367,2,Other Vehicle,Honda,,2015,
+368,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+368,2,Other Vehicle,Toyota,,2017,
+369,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+369,2,Other Vehicle,Ford,,,
+370,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+370,2,Other Vehicle,CB,,2020,
+371,1,AV Test Vehicle,LEXUS,RX450h,2016,Moderate
+371,2,Other Vehicle,Lexus,RX350,2015,
+372,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+372,2,Other Vehicle,Toyota,,,
+373,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+374,1,AV Test Vehicle,CRUISE,AV,2020,None
+374,2,Other Vehicle,Toyota,,2012,
+375,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+375,2,Other Vehicle,BMW,,2016,
+376,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+376,2,Other Vehicle,,,,
+377,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+377,2,Other Vehicle,Toyota,Sienna,,
+378,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+378,2,Other Vehicle,Infiniti,QX70,,
+379,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+379,2,Other Vehicle,FHRT,,,
+380,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,None
+380,2,Other Vehicle,Ford,Escape,2010,
+381,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+381,2,Other Vehicle,Honda,Civic,2019,Moderate
+382,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+382,2,Other Vehicle,Mitsubishi,Outlander,2020,
+383,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+383,2,Other Vehicle,Toyota,Corolla,2016,
+384,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+384,2,Other Vehicle,Chevrolet,Malibu,2020,
+385,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+385,2,Other Vehicle,Chevrolet,Silverado,2009,
+386,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+386,2,Other Vehicle,,,,
+387,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+388,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+388,2,Other Vehicle,Toyota,Scion TC,2009,
+389,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+389,2,Other Vehicle,Honda,,2009,
+390,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+390,2,Other Vehicle,Toyota,Prius,2013,
+391,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+391,2,Other Vehicle,Toyota,Prius,,
+392,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+392,2,Other Vehicle,Buick,Enclave,,
+393,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+394,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+394,2,Other Vehicle,Lexus,4H,2021,
+395,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+395,2,Other Vehicle,,,,
+396,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+396,2,Other Vehicle,BMW,325I,2001,
+397,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+397,2,Other Vehicle,Honda,CR-V,,
+398,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+398,2,Other Vehicle,Audi,A3,2016,
+399,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+399,2,Other Vehicle,Lexus,RX400H,2007,
+400,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Moderate
+400,2,Other Vehicle,Toyota,,2019,
+401,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+401,2,Other Vehicle,Honda,Civic,2007,
+402,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+402,2,Other Vehicle,GMC,Acadia,2011,
+403,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+403,2,Other Vehicle,Nissan,Rouge,2020,
+404,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+404,2,Other Vehicle,Chevrolet,,,
+405,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+405,2,Motorcycle,,,,
+406,1,AV Test Vehicle,Autonomous,,2020,Minor
+406,2,Other Vehicle,Range Rover,HSE,2020,
+407,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+407,2,Other Vehicle,Honda,Pilot,2007,
+408,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+408,2,Other Vehicle,Toyota,Prius,2013,
+409,1,AV Test Vehicle,CRUISE,AV,2020,None
+409,2,Other Vehicle,,,,
+409,3,Bicyclist,,,,
+410,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+410,2,Other Vehicle,Toyota,RAV4,2018,
+411,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+411,2,Other Vehicle,Subaru,,2018,
+412,1,AV Test Vehicle,TOYOTA,Highlander,2016,None
+412,2,Other Vehicle,,Nissan,,
+413,1,AV Test Vehicle,TOYOTA,Highlander,2016,None
+413,2,Other Vehicle,,,,
+413,3,Bicyclist,,,,
+414,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+414,2,Other Vehicle,Ford,Fusion,2016,
+414,3,Other Vehicle,,,,
+415,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+415,2,Other Vehicle,Toyota,,2012,
+416,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+416,2,Other Vehicle,Toyota,Tacoma,2008,
+417,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+417,2,Bicyclist,,,,
+418,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+419,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Severe
+419,2,Other Vehicle,,,,
+420,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+420,2,Other Vehicle,BMW,4 Series,2016,
+421,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+421,2,Other Vehicle,BMW,,,
+422,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+422,2,Other Vehicle,Ford,Fusion,2010,
+423,1,AV Test Vehicle,LEXUS,RX450h,2017,Minor
+424,1,AV Test Vehicle,LEXUS,RX450h,2017,Minor
+425,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+425,2,Other Vehicle,Hyundai,,,
+426,1,AV Test Vehicle,Autonomous,,2020,Minor
+426,2,Other Vehicle,Toyota,Camry,2019,
+427,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+427,2,Other Vehicle,Honda, ,,
+428,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+428,2,Other Vehicle,Honda,Civic,2003,
+429,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+429,2,Other Vehicle,,,,
+429,3,Bicyclist,,,,
+430,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+430,2,Other Vehicle,Honda,Element,,
+431,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+431,2,Other Vehicle,Toyota,Prius,2013,
+432,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+432,2,Other Vehicle,Ford,F250,2004,
+433,1,AV Test Vehicle,LEXUS,RX450h,2017,Minor
+434,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+434,2,Other Vehicle,Honda,,2010,
+435,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+435,2,Other Vehicle,,,,
+435,3,Scooterist,,,,
+436,1,AV Test Vehicle,CRUISE,AV,2022,Severe
+436,2,Other Vehicle,,,,
+436,3,Bicyclist,,,,
+437,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+437,2,Other Vehicle,Honda,,,
+438,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+438,2,Other Vehicle,Ranger,,2004,
+439,1,AV Test Vehicle,Hyundai,Kona,2019,Minor
+440,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Moderate
+440,2,Other Vehicle,Toyota,Prius,,
+441,1,AV Test Vehicle,Chevrolet,Bolt,2022,None
+441,2,Other Vehicle,Honda,,,
+442,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+442,2,Other Vehicle,Toyota,Rav4,2021,
+443,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+443,2,Other Vehicle,Honda,Fit,2019,
+444,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+444,2,Other Vehicle,,,,
+445,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+445,2,Other Vehicle,Lexus,CT 200H,2011,
+446,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,None
+446,2,Other Vehicle,,,,
+447,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+447,2,Other Vehicle,Subaru,Forester,2021,
+448,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+448,2,Other Vehicle,Mazda,CX-5,2021,
+449,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+449,2,Other Vehicle,,,,
+450,1,AV Test Vehicle,HYUNDAI,KONA EV,2020,Minor
+450,2,Other Vehicle,Honda,HR-V,2016,
+451,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+451,2,Other Vehicle,Ford,F-150,2018,
+452,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+452,2,Other Vehicle,Lexus,,,
+453,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+454,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+454,2,Other Vehicle,Acura,TL,2004,
+455,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+455,2,Other Vehicle,Honda,,,
+456,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+456,2,Other Vehicle,,,,
+457,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+457,2,Other Vehicle,Toyota,Rav 4,2015,
+457,3,Other Vehicle,,,,
+458,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+458,2,Bicyclist,,,,
+459,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+459,2,Other Vehicle,Toyota,Tacoma,2006,
+460,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+460,2,Other Vehicle,BMW,,,
+461,1,AV Test Vehicle,CRUISE,AV,2020,Moderate
+461,2,Other Vehicle,Hyundai,,,
+462,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,None
+462,2,Other Vehicle,GMC,Sierra,2007,
+463,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+463,2,Other Vehicle,Subaru,Impreza,2018,
+464,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+464,2,Other Vehicle,Nissan,Frontier,2016,
+465,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+465,2,Other Vehicle,Audi,Q5,2021,
+466,1,AV Test Vehicle,Autonomous,,2020,Minor
+466,2,Other Vehicle,BMW,,,
+467,1,AV Test Vehicle,HYUNDAI,IONIQ 5,2020,Minor
+467,2,Other Vehicle,Toyota,Carolla,2016,
+468,1,AV Test Vehicle,HYUNDAI,KONA,2021,None
+468,2,Other Vehicle,BMW,X5,2015,
+469,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+469,2,Other Vehicle,Hyundai,Genesis,2013,
+470,1,AV Test Vehicle,Mercedes  Benz,S350D,2021,Minor
+470,2,Other Vehicle,,,,
+471,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+471,2,Other Vehicle,Honda,Fit,2009,
+472,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+472,2,Other Vehicle,Honda,CRV,2022,Minor
+473,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+473,2,Other Vehicle,BMW,i3,2017,
+474,1,AV Test Vehicle,CRUISE,AV,2022,None
+474,2,Other Vehicle,Ford,Mustang,,
+475,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+475,2,Motorcycle,Suzi,RS,2006,
+476,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+476,2,Other Vehicle,,,,
+476,3,Scooterist,,,,
+477,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+477,2,Other Vehicle,Honda,,2014,
+478,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+478,2,Other Vehicle,Toyota,Tacoma,2011,
+479,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+479,2,Pedestrian,,,,
+480,1,AV Test Vehicle,CRUISE,AV,2022,Severe
+480,2,Other Vehicle,Toyota,Prius,2016,
+481,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+481,2,Other Vehicle,Fiat,500L,2015,
+482,1,AV Test Vehicle,,,0,
+482,2,Other Vehicle,,,0,
+483,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+483,2,Other Vehicle,,,,
+484,1,AV Test Vehicle,CRUISE,AV,2020,Moderate
+484,2,Other Vehicle,Mazda,CX-9,2021,
+485,1,AV Test Vehicle,LEXUS,RX450h,2016,Moderate
+485,2,Other Vehicle,Mazda,3,,
+486,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+487,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+487,2,Other Vehicle,Honda,Accord,2022,
+488,1,AV Test Vehicle,Autonomous,,2020,None
+488,2,Other Vehicle,,,,
+488,3,Bicyclist,,,,
+489,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+489,2,Other Vehicle,Mercedes,VN,2015,
+490,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+490,2,Other Vehicle,,,,
+491,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+491,2,Other Vehicle,,,,
+492,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+492,2,Other Vehicle,,,,
+493,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+493,2,Other Vehicle,Toyota,Prius,2007,
+494,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+494,2,Other Vehicle,,,,
+495,1,AV Test Vehicle,CRUISE,AV,2022,Moderate
+495,2,Other Vehicle,Hyundai,Elantra,,
+496,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+496,2,Other Vehicle,Toyota,FJ Cruiser,,
+497,1,AV Test Vehicle,CRUISE,AV,2020,Moderate
+497,2,Other Vehicle,,,,
+498,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+498,2,Other Vehicle,Lexus,,1998,
+499,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+499,2,Other Vehicle,,,,
+500,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+500,2,Other Vehicle,Honda,Accord,2007,
+501,1,AV Test Vehicle,Chrysler,Pacifica,2020,Minor
+502,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+502,2,Other Vehicle,Toyota,Rav4,2013,
+503,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Severe
+503,2,Other Vehicle,Jeep,Compass,2015,
+504,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+504,2,Other Vehicle,,,,
+505,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+505,2,Other Vehicle,,,,
+506,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+506,2,Other Vehicle,,,,
+507,1,AV Test Vehicle,Autonomous,,2020,Minor
+507,2,Other Vehicle,Honda,SUV,,
+508,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+508,2,Other Vehicle,,,,
+509,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+509,2,Other Vehicle,Honda,Insight,2010,
+510,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+510,2,Other Vehicle,Toyota,Sienna,2012,
+511,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+511,2,Motorcycle,Yamaha,SMAX,2020,
+512,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+512,2,Other Vehicle,,,,
+512,3,Bicyclist,,,,
+513,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+513,2,Other Vehicle,Lexus,,2015,
+514,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+514,2,Other Vehicle,Honda,Accord,,
+515,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+515,2,Other Vehicle,,,,
+516,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Moderate
+516,2,Other Vehicle,,,,
+517,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+517,2,Other Vehicle,,,,
+518,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+518,2,Other Vehicle,Toyota,LTD,1999,
+519,1,AV Test Vehicle,FORD,ESCAPE,2020,Minor
+520,1,AV Test Vehicle,TOYOTA,Camry SE,2017,Minor
+520,2,Other Vehicle,Hyundai,Kona,2020,
+521,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+521,2,Other Vehicle,,,,
+522,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+522,2,Other Vehicle,Nissan,Altima,2020,
+523,1,AV Test Vehicle,LEXUS,RX450h,2016,Minor
+523,2,Other Vehicle,Toyota,Camry,2023,
+524,1,AV Test Vehicle,LEXUS,RX450h,2017,Moderate
+524,2,Other Vehicle,Ford,F-150,2015,
+525,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+526,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+526,2,Other Vehicle,Ford,Mustang,1995,
+527,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+527,2,Other Vehicle,Honda,CR-V,2005,
+528,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+528,2,Other Vehicle,Lexus,GS,2013,
+529,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+529,2,Other Vehicle,Mazda,Mazda 3,2005,
+530,1,AV Test Vehicle,CRUISE,AV,2023,Minor
+530,2,Other Vehicle,Nissan,Juke,2013,
+531,1,AV Test Vehicle,Mercedes  Benz,S450,2021,Minor
+531,2,Other Vehicle,Ford,F150,,
+532,1,AV Test Vehicle,Mercedes  Benz,S450,2021,Minor
+532,2,Other Vehicle,Tesla,Model S,2018,
+533,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+533,2,Other Vehicle,,VN,2021,
+534,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+534,2,Other Vehicle,Toyota,Corolla SE,2022,
+535,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+535,2,Other Vehicle,Hyundai,Accent,2013,
+535,3,Other Vehicle,,,,
+536,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+536,2,Other Vehicle,Honda,CRV,2018,
+537,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+537,2,Other Vehicle,Acura,,2006,
+538,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+538,2,Other Vehicle,Toyota,Prius,2010,
+539,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+539,2,Other Vehicle,Honda,Accord,2006,
+540,1,AV Test Vehicle,LEXUS,RX450h,2016,Minor
+541,1,AV Test Vehicle,CRUISE,AV,2023,Minor
+541,2,Other Vehicle,Honda,Accord,,
+542,1,AV Test Vehicle,CRUISE,AV,2023,Minor
+542,2,Other Vehicle,Dodge,Charger,,
+543,1,AV Test Vehicle,CRUISE,AV,2023,Severe
+543,2,Other Vehicle,BMW,,,
+544,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+544,2,Other Vehicle,Tesla,,,
+545,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+545,2,Other Vehicle,Toyota,,,
+546,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+546,2,Other Vehicle,Tesla,Model 3,2019,
+547,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+547,2,Other Vehicle,Toyota,Corolla,,
+548,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+548,2,Other Vehicle,Tesla,Model 3,2022,
+549,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+549,2,Other Vehicle,Mitsubishi,Outlander,2016,
+550,1,AV Test Vehicle,Mercedes  Benz,S580,2021,Minor
+550,2,Other Vehicle,,Frht Truck Tractor,2014,
+551,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+551,2,Other Vehicle,,,,
+552,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+552,2,Other Vehicle,Nissan,Frontier,,
+553,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2016,Minor
+553,2,Other Vehicle,Volvo,C70,2011,
+554,1,AV Test Vehicle,Mercedes  Benz,S580,2022,Minor
+554,2,Other Vehicle,Jeep,,2020,
+555,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+556,1,AV Test Vehicle,TOYOTA ,HIGHLANDER,2016,Minor
+556,2,Other Vehicle,Isuzu,,,
+557,1,AV Test Vehicle,LEXUS,RX450h,2016,Minor
+558,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+558,2,Other Vehicle,Toyota,Prius,2005,
+559,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+559,2,Other Vehicle,,,,
+560,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+560,2,Other Vehicle,,,,
+561,1,AV Test Vehicle,CRUISE,AV,2023,Moderate
+561,2,Other Vehicle,Semi-Trailer Truck,,2023,
+562,1,AV Test Vehicle,Nissan,Leaf,2019,Minor
+562,2,Other Vehicle,Dodge,,2020,
+563,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+564,1,AV Test Vehicle,CRUISE,AV,2022,Moderate
+564,2,Other Vehicle,Infiniti,Q50,2015,
+565,1,AV Test Vehicle,CRUISE,AV,2023,Severe
+565,2,Other Vehicle,Mercedes,Sedan,,
+566,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+566,2,Other Vehicle,Toyota,Carolla SE,2012,
+567,1,AV Test Vehicle,TOYOTA,Highlander,2016,Minor
+567,2,Other Vehicle,Honda,Insight,2019,
+568,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+569,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+569,2,Other Vehicle,Tesla,Model S,2015,
+570,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+570,2,Other Vehicle,Honda,CR-V,2021,
+571,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+572,1,AV Test Vehicle,CRUISE,AV,2023,Moderate
+573,1,AV Test Vehicle,CRUISE,AV,2023,Moderate
+573,2,Other Vehicle,Bus,,,
+574,1,AV Test Vehicle,CRUISE,AV,2022,None
+574,2,Other Vehicle,Tucson,,2022,
+575,1,AV Test Vehicle,CRUISE,AV,2022,Moderate
+576,1,AV Test Vehicle,CRUISE,AV,2023,Moderate
+576,2,Other Vehicle,,,,
+577,1,AV Test Vehicle,Autonomous,,2020,None
+577,2,Other Vehicle,Smart Car,,2019,
+577,3,Other Vehicle,,,,
+578,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+578,2,Other Vehicle,Honda,Pilot,2017,
+579,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+579,2,Other Vehicle,Ford,C-Max,,
+580,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+580,2,Other Vehicle,,,,
+581,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+581,2,Other Vehicle,,,,
+582,1,AV Test Vehicle,CRUISE,AV,2023,Moderate
+582,2,Other Vehicle,,Hatchback,,
+583,1,AV Test Vehicle,CRUISE,AV,2023,Minor
+583,2,Other Vehicle,,Sedan,,
+584,1,AV Test Vehicle,TOYT,HIGHLANDER,2017,Minor
+585,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+585,2,Other Vehicle,Land Rover,Range Rover,2021,
+586,1,AV Test Vehicle,CRUISE,AV,2022,Moderate
+586,2,Other Vehicle,,Sedan,,
+587,1,AV Test Vehicle,CRUISE,AV,2023,Moderate
+587,2,Other Vehicle,,SUV,,
+588,1,AV Test Vehicle,Nissan,Leaf,2023,Minor
+588,2,Other Vehicle,,,,
+588,3,Bicyclist,,,,
+589,1,AV Test Vehicle,Mercedes  Benz,S450,2021,Minor
+589,2,Other Vehicle,Porsche,Cayenne,,
+590,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+590,2,Other Vehicle,Toyota,RAV4,2020,
+591,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+591,2,Other Vehicle,Nissan,Kicks,,
+592,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+593,1,AV Test Vehicle,CRUISE,AV,2023,Minor
+593,2,Other Vehicle,Vespa,,,
+594,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+594,2,Other Vehicle,Honda,CR-V,2007,
+595,1,AV Test Vehicle,CRUISE,AV,2022,Severe
+596,1,AV Test Vehicle,CRUISE,AV,2022,Moderate
+596,2,Other Vehicle,Scooter,,,
+597,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+597,2,Other Vehicle,Honda,Civic,2021,
+598,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+598,2,Bicyclist,,,,
+599,1,AV Test Vehicle,LEXUS,RX450h,2016,Minor
+599,2,Other Vehicle,Volkswagen,Jetta,2019,
+600,1,AV Test Vehicle,TOYT,HIGHLANDER,2017,Minor
+600,2,Other Vehicle,BMW,X3,2018,
+601,1,AV Test Vehicle,TOYT,HIGHTLANDER,2017,Minor
+601,2,Other Vehicle,,,,
+602,1,AV Test Vehicle,CRUISE,AV,2023,Severe
+603,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+603,2,Other Vehicle,Subaru,Impreza,2007,
+604,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+605,1,AV Test Vehicle,HYUNDAI,KONA,2021,Minor
+605,2,Other Vehicle,Honda,Accord,,
+606,1,AV Test Vehicle,NISSAN,LEAF,2019,Moderate
+606,2,Other Vehicle,Volvo,,2018,
+607,1,AV Test Vehicle,Mercedes  Benz,S500 4MATIC,2021,Minor
+607,2,Other Vehicle,Mazda,3,2016,
+608,1,AV Test Vehicle,Mercedes  Benz,S580,2022,Moderate
+609,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+609,2,Other Vehicle,GMC,,,
+610,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+610,2,Other Vehicle,Smart,Fortwo,2016,
+611,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+611,2,Other Vehicle,GMC,Denali Yukon,,
+612,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+612,2,Other Vehicle,Transit,Cargo Van,2018,
+613,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+613,2,Other Vehicle,Toyota,C-HR,2018,
+614,1,AV Test Vehicle,CRUISE,AV,2022,Severe
+614,2,Other Vehicle,Ariculating Boom Lift,,2016,
+615,1,AV Test Vehicle,CRUISE,AV,2020,None
+615,2,Other Vehicle,Spin Scooter,,,
+616,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+616,2,Other Vehicle,,,,
+617,1,AV Test Vehicle,Toyota ,Highlander,2016,Moderate
+617,2,Other Vehicle,Toyota,4Runner,2018,
+618,1,AV Test Vehicle,CRUISE,AV,2023,Moderate
+619,1,AV Test Vehicle,CRUISE,AV,2023,Minor
+619,2,Other Vehicle,Lexus,Sedan,,Minor
+620,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+620,2,Other Vehicle,,Semi-trailer truck,,
+621,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+621,2,Other Vehicle,Mazda,B2600i,1991,
+622,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+622,2,Other Vehicle,Ford,F-150,,
+623,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+623,2,Other Vehicle,Chevrolet,Silverado,,
+624,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+624,2,Other Vehicle,Kia,Forte,2022,
+625,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+625,2,Other Vehicle,Toyota,Avalon XLS,2002,
+626,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+626,2,Other Vehicle,,,,
+626,3,Bicyclist,,,,
+627,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+627,2,Other Vehicle,GMC,Envoy,2011,
+628,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+628,2,Other Vehicle,Infiniti,Q60,,
+628,3,Other Vehicle,,,,
+629,1,AV Test Vehicle,TOYOTA,PRIUS,2020,Minor
+629,2,Other Vehicle,Lexus,GX,2022,
+630,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+630,2,Other Vehicle,Ford,Contour 24V,,
+631,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+631,2,Other Vehicle,Kia,EV6,,
+632,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+632,2,Other Vehicle,,,,
+633,1,AV Test Vehicle,CRUISE,AV,2022,Moderate
+633,2,Other Vehicle,Pickup Truck,,,
+634,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+634,2,Other Vehicle,Sedan,,,
+635,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+635,2,Other Vehicle,,,,
+635,3,Bicyclist,,,,
+636,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+636,2,Other Vehicle,Subaru,Outback,2013,
+637,1,AV Test Vehicle,Nissan,Leaf,2023,Minor
+637,2,Other Vehicle,Ford,,1994,
+638,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+639,1,AV Test Vehicle,TOYOTA,Camry,2017,Minor
+640,1,AV Test Vehicle,JAGUAR,I-Pace,2021,Minor
+640,2,Other Vehicle,Hyundai,Elantra,2013,
+641,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+641,2,Other Vehicle,Toyota,Venza FWD V6,2009,
+642,1,AV Test Vehicle,CRUISE,AV,2023,Minor
+642,2,Other Vehicle,Freightliner,,2016,
+643,1,AV Test Vehicle,CRUISE,AV,2020,Moderate
+643,2,Other Vehicle,Ford,Truck,,
+644,1,AV Test Vehicle,CRUISE,AV,2023,Minor
+644,2,Other Vehicle,Honda,Odyssey,1999,
+645,1,AV Test Vehicle,CRUISE,AV,2023,Severe
+645,2,Other Vehicle,Dodge,Charger,2021,
+646,1,AV Test Vehicle,TOYOTA,Highlander,2017,None
+646,2,Other Vehicle,Nissan,Altima,2016,
+647,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+647,2,Other Vehicle,Volkswagen,Passat,2012,
+648,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+648,2,Other Vehicle,,,,
+648,3,Bicyclist,,,,
+649,1,AV Test Vehicle,Mercedes  Benz,S-580,2021,Minor
+649,2,Other Vehicle,Chevrolet,,2013,
+650,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+650,2,Other Vehicle,Large Truck,,,
+651,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+651,2,Other Vehicle,Dodge,Charger GT Sedan 4D,,
+652,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+652,2,Other Vehicle,Honda,Odyssey,2003,
+653,1,AV Test Vehicle,NAVYA,AV,2018,Minor
+653,2,Other Vehicle,Toyota,Corolla,2016,
+654,1,AV Test Vehicle,TOYT,HIGHLANDER,2017,Minor
+654,2,Other Vehicle,Chevrolet,Express,2001,
+655,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+655,2,Other Vehicle,,Delivery Truck,,
+656,1,AV Test Vehicle,Chrysler,Pacifica,2020,None
+656,2,Other Vehicle,,,,
+656,3,Scooterist,,,,
+657,1,AV Test Vehicle,LINC,MKZ-HYBRID,2017,Minor
+657,2,Other Vehicle,Lexus,RX 450H,2018,
+658,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+658,2,Other Vehicle,Land Rover,Range Rover,2012,
+659,1,AV Test Vehicle,Lincoln ,MKZ,2019,Minor
+660,1,AV Test Vehicle,LEXUS,RX450h,2017,Severe
+660,2,Other Vehicle,Chevrolet,Silverado,2013,
+661,1,AV Test Vehicle,Nissan,Leaf,2023,Minor
+661,2,Other Vehicle,Toyota,Highlander,2006,
+662,1,AV Test Vehicle,CRUISE,AV,2023,Minor
+662,2,Other Vehicle,Tesla,Model 3,2018,
+663,1,AV Test Vehicle,CRUISE,AV,2020,Minor
+663,2,Other Vehicle,CHRYSLER,Voyager,2021,
+664,1,AV Test Vehicle,LEXUS,RX450h,2017,Minor
+665,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+665,2,Other Vehicle,Honda,LX Sedan 4D,,
+666,1,AV Test Vehicle,FORD,FUSION,2019,Minor
+666,2,Other Vehicle,Mercedes Benz,Metris,2018,
+667,1,AV Test Vehicle,TOYT,HIGHLANDER,2017,Minor
+667,2,Other Vehicle,,,,
+668,1,AV Test Vehicle,LEXUS,RX450h,2016,Minor
+669,1,AV Test Vehicle,LINC,MKZ-HYBRID,2016,Minor
+670,1,AV Test Vehicle,LEXUS,RX450h,2016,Minor
+670,2,Other Vehicle,Lexus,RX300,2000,
+671,1,AV Test Vehicle,JAGUAR,I-Pace,2021,Minor
+671,2,Other Vehicle,Mercedes-Benz,GLS 450,2017,
+672,1,AV Test Vehicle,CRUISE,AV,2022,Minor
+672,2,Other Vehicle,Mitsubishi,Outlander,2020,
+673,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+673,2,Other Vehicle,Toyota,Prius,2017,
+673,3,Other Vehicle,,,,
+674,1,AV Test Vehicle,JAGUAR,I-pace,2021,Moderate
+674,2,Other Vehicle,Toyota,Corolla,2013,
+675,1,AV Test Vehicle,TOYOTA,PRIUS,2022,Minor
+675,2,Other Vehicle,Mazda,MX-5,2019,
+676,1,AV Test Vehicle,MERZ,S580,2022,Minor
+676,2,Other Vehicle,Lexus,,2016,
+677,1,AV Test Vehicle,TOYOTA,Highlander,2017,Moderate
+677,2,Other Vehicle,Toyota,SUV,,
+677,3,Other Vehicle,,,,
+678,1,AV Test Vehicle,TOYOTA,CAMRY,2017,Minor
+678,2,Other Vehicle,Toyota,Corolla,2007,
+679,1,AV Test Vehicle,TOYOTA,PRIUS,2022,Minor
+679,2,Other Vehicle,Mazda,,2023,
+680,1,AV Test Vehicle,Nissan,Leaf,2023,Minor
+680,2,Other Vehicle,Toyota,,2015,
+681,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+681,2,Other Vehicle,Kia,Telluride,2022,
+682,1,AV Test Vehicle,TOYT,HIGHLANDER,2017,Minor
+682,2,Other Vehicle,International,4300SBA,2018,
+683,1,AV Test Vehicle,TOYOTA,Highlander,2019,Minor
+683,2,Other Vehicle,unknown,unknown,,
+684,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+684,2,Other Vehicle,Honda,Odyssey,,
+685,1,AV Test Vehicle,LEXUS,RX450h,2017,Minor
+686,1,AV Test Vehicle,TOYOTA,PRIUS,2022,Minor
+686,2,Other Vehicle,Honda,CR-V,2023,
+687,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+687,2,Other Vehicle,Toyota,Camry,2018,
+688,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+689,1,AV Test Vehicle,LEXUS,RX450h,2016,Minor
+690,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+690,2,Other Vehicle,Toyota,Camry,,
+691,1,AV Test Vehicle,TOYOTA,Highlander,2019,Moderate
+691,2,Other Vehicle,,,,
+692,1,AV Test Vehicle,TOYOTA,Highlander,2019,Moderate
+692,2,Other Vehicle,Toyota,Prius,,
+693,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+693,2,Other Vehicle,,,,
+693,3,Bicyclist,,,,
+694,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+695,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+695,2,Other Vehicle,Ford,4C,2017,
+696,1,AV Test Vehicle,TOYOTA,PRIUS,2022,Minor
+697,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+697,2,Other Vehicle,Audi,Q3 Quattro,2024,
+698,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+698,2,Other Vehicle,Toyota,Avalon,2007,
+699,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+699,2,Other Vehicle,Tesla,Model 3,2020,
+700,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,None
+700,2,Other Vehicle,Honda,Fit,2013,
+701,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+701,2,Other Vehicle,BMW,430i,,
+702,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+702,2,Other Vehicle,Nissan,Murano,2007,
+703,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+703,2,Other Vehicle,Audi,Q5,2012,
+704,1,AV Test Vehicle,ACURA,RLX,2015,Moderate
+705,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+705,2,Other Vehicle,Isuzu,Truck,,
+706,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+706,2,Other Vehicle,Ford,F-350 Super Duty Lariat,2003,
+707,1,AV Test Vehicle,Lincoln ,MKZ,2019,None
+708,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+709,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,None
+709,2,Other Vehicle,Honda,PCX,,Minor
+710,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+711,1,AV Test Vehicle,Lincoln ,MKZ,2019,Minor
+712,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+712,2,Other Vehicle,Unknown,Unknown,,
+713,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+713,2,Other Vehicle,Hyundai,Sonata,2022,
+714,1,AV Test Vehicle,TOYOTA,PRIUS,2022,None
+714,2,Pedestrian,,,,
+715,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+715,2,Other Vehicle,,Toyota,,
+716,1,AV Test Vehicle,Zoox,AV,2023,Moderate
+716,2,Other Vehicle,Nissan,,2012,
+717,1,AV Test Vehicle,Nissan,Leaf,2023,Moderate
+717,2,Other Vehicle,Toyota,RAV4,2020,Minor
+718,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+718,2,Other Vehicle,Chevrolet,Malibu LT,2022,
+719,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+719,2,Other Vehicle,Toyota,RAV4 Hybrid LE,2021,
+720,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+720,2,Other Vehicle,Honda,Accord LX,2002,
+721,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+721,2,Other Vehicle,Toyota,Highlander,2014,
+722,1,AV Test Vehicle,NISSAN,LEAF,2019,Moderate
+722,2,Other Vehicle,CHEV,CRUZE,2014,Moderate
+723,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+723,2,Other Vehicle,CHEV,,2007,None
+724,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+724,2,Other Vehicle,,,,
+724,3,Bicyclist,,,,
+725,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+725,2,Other Vehicle,Toyota,Prius,2010,
+726,1,AV Test Vehicle,TOYOTA,Highlander,2019,Minor
+726,2,Other Vehicle,Tesla,3,2018,Moderate
+726,3,Other Vehicle,,,,
+727,1,AV Test Vehicle,TOYOTA,Highlander,2019,None
+727,2,Bicyclist,,,,
+728,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+728,2,Other Vehicle,HONDA,CIVIC,2017,Minor
+729,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+730,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+730,2,Other Vehicle,HONDA,CR-V LX,2006,
+731,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+731,2,Other Vehicle,HONDA,ACCORD,2022,
+732,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+732,2,Other Vehicle,Kia,Sportage LX,2023,Minor
+733,1,AV Test Vehicle,TOYT,HIGHLANDER,2017,Minor
+734,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+735,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+735,2,Other Vehicle,,,,Minor
+735,3,Bicyclist,,,,
+736,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+737,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+737,2,Other Vehicle,NISSAN,ROGUE,2011,Minor
+738,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+738,2,Other Vehicle,TOYOTA,HIGHLANDER,2010,Minor
+739,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,None
+739,2,Other Vehicle,HONDA,ACCORD,2014,Minor
+740,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+740,2,Other Vehicle,VOLKSWAGEN,,2009,Minor
+741,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+741,2,Other Vehicle,HONDA,CIVIC,2006,Minor
+742,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+742,2,Other Vehicle,,,,
+743,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+743,2,Other Vehicle,NFLY,XCELSIOR,2016,Minor
+744,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+744,2,Other Vehicle,CHEV,MALIBU,2024,Minor
+745,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+745,2,Other Vehicle,ISUZU,TANK,2014,
+746,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+746,2,Other Vehicle,TOYOTA,PRIUS,2010,
+747,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+747,2,Other Vehicle,FREIGHTLINER,CASCADIA,2019,
+748,1,AV Test Vehicle,TOYT,Highlander,2017,
+749,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+749,2,Other Vehicle,HONDA,ODYSSEY,2003,
+750,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+750,2,Other Vehicle,TOYOTA,SIENNA,2012,
+751,1,AV Test Vehicle,Lexus,LS500H,2018,Minor
+751,2,Other Vehicle,TOYOTA,CAMRY,2023,Minor
+752,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+752,2,Other Vehicle,CHEVROLET,EL CAMINO,1972,
+752,3,Other Vehicle,,,,
+753,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+753,2,Other Vehicle,TOYOTA,4RUNNER,2004,
+754,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+754,2,Other Vehicle,NISSAN,MURANO,2010,
+755,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,None
+755,2,Skateboarder,,,,
+756,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+756,2,Other Vehicle,FORD,TRANSIT,2022,
+757,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+757,2,Other Vehicle,HINO,TOW,2024,
+758,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+758,2,Other Vehicle,LEXUS,RX350,2019,Minor
+758,3,Other Vehicle,,,,
+759,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+759,2,Other Vehicle,DODGE,RAM,2022,
+760,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+760,2,Other Vehicle,FORD,E-450 SUPER DUTY,2005,
+761,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+761,2,Other Vehicle,HONDA,PRELUDE,1997,
+762,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+762,2,Other Vehicle,HONDA,CIVIC,2018,
+763,1,AV Test Vehicle,Nissan,LEAF ,2023,Minor
+763,2,Other Vehicle,FORD,F-150,2017,
+764,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+764,2,Other Vehicle,FREIGHTLINER,SPRINTER 2500,2014,
+765,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+765,2,Other Vehicle,LEXUS,RX,2018,
+766,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+766,2,Other Vehicle,HONDA,CIVIC,2012,
+767,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+767,2,Other Vehicle,,,,
+768,1,AV Test Vehicle,HYUNDAI,KONA ELECTRIC,2021,Minor
+768,2,Other Vehicle,SUBARU,,2007,Minor
+769,1,AV Test Vehicle,Zoox,Sedan,2024,Minor
+769,2,Other Vehicle,Nissan,Pathfinder,,
+770,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+771,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+771,2,Other Vehicle,FREIGHTLINER,MT45 CHASSIS,2017,
+772,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+772,2,Other Vehicle,DODGE,CHALLENGER,2019,
+773,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+773,2,Other Vehicle,,,,
+774,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+774,2,Other Vehicle,FREIGHTLINER,M2 106,2018,
+775,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+776,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+776,2,Other Vehicle,LEXUS,LX470,2010,
+776,3,Other Vehicle,,,,
+776,4,Other Vehicle,,,,
+776,5,Other Vehicle,,,,
+777,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+777,2,Other Vehicle,TOYOTA,COROLLA,2010,
+778,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+778,2,Other Vehicle,BUICK,LUCERNE,2007,
+779,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+779,2,Other Vehicle,TOYOTA,YARIS,2009,
+780,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Moderate
+780,2,Other Vehicle,PENSKE,,,
+781,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+782,1,AV Test Vehicle,TOYOTA,SIENNA,2023,Severe
+782,2,Other Vehicle,SUBARU,FORESTER,2012,
+783,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+783,2,Other Vehicle,ACURA,MDX,2018,
+784,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+784,2,Other Vehicle,LINCOLN,NAVIGATOR,2019,
+785,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+785,2,Other Vehicle,TOYOTA,CAMRY,2023,
+786,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+786,2,Other Vehicle,TOYOTA,PRIUS,2010,
+787,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+787,2,Other Vehicle,HONDA,CIVIC,2025,
+788,1,AV Test Vehicle,TOYOTA,Highlander,2017,Severe
+788,2,Other Vehicle,VOLVO,S60,,
+789,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+789,2,Other Vehicle,NISSAN,VERSA,2009,
+790,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Moderate
+790,2,Other Vehicle,VOLKSWAGEN,,,
+791,1,AV Test Vehicle,ZOOX,SEDAN,2024,Minor
+791,2,Other Vehicle,CHEVEROLET,VOLT,,
+792,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+793,1,AV Test Vehicle,CHRYSLER,PACIFICA,2020,Minor
+793,2,Other Vehicle,HONDA,ACCORD,2021,Minor
+794,1,AV Test Vehicle,MERCEDES-BENZ,S580 4M,2022,Minor
+794,2,Other Vehicle,,,,
+795,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+795,2,Other Vehicle,TOYOTA,PRIUS,2015,
+796,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+797,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,None
+797,2,Other Vehicle,CHEVROLET,CAMARO,2016,Minor
+798,1,AV Test Vehicle,ZOOX,SEDAN,2024,Minor
+798,2,Other Vehicle,BMW,X1,,
+799,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+800,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+801,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+801,2,Other Vehicle,TESLA,Y,2025,
+802,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+802,2,Other Vehicle,Van Hool,TDX,2019,
+803,1,AV Test Vehicle,LINCOLN,MKZ,2018,Minor
+803,2,Other Vehicle,TOYOTA,AVALON,,
+804,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+804,2,Other Vehicle,HONDA,ACCORD,2014,
+805,1,AV Test Vehicle,TOYT,Highlander,2017,Moderate
+805,2,Other Vehicle,CHEVROLET,IMPALA,2015,Moderate
+806,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+806,2,Other Vehicle,SUBARU,OUTBACK,2021,
+807,1,AV Test Vehicle,ZOOX,SEDAN,2024,Minor
+807,2,Bicyclist,,,,
+808,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Moderate
+808,2,Other Vehicle,HONDA,HIGHLANDERCIVIC,,
+809,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+809,2,Other Vehicle,TOYOTA,PRIUS,2010,Minor
+810,1,AV Test Vehicle,ZEEKR,CM1E,2023,Minor
+810,2,Other Vehicle,LEXUS,CT,2017,
+811,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+811,2,Other Vehicle,ISUZU,NPR,2020,
+812,1,AV Test Vehicle,Nissan,Leaf,2023,Moderate
+812,2,Other Vehicle,BMW,X3,2025,Moderate
+813,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+814,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+814,2,Other Vehicle,BMW,X5,2013,
+815,1,AV Test Vehicle,ZOOX,AV,2024,None
+815,2,Scooterist,,,,
+816,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+816,2,Other Vehicle,GMC,VAN,1982,
+817,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+817,2,Other Vehicle,TOYOTA,PRUIS,2005,Minor
+818,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+818,2,Other Vehicle,UNK,,,Minor
+819,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+819,2,Other Vehicle,FORD,TRANSIT,2020,
+820,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,None
+820,2,Other Vehicle,,,,
+821,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+821,2,Other Vehicle,HONDA,CIVIC LX,2010,
+822,1,AV Test Vehicle,TOYOTA,Highlander,2019,Minor
+822,2,Other Vehicle,HONDA,ACCORD,2019,
+823,1,AV Test Vehicle,TOYOTA,Highlander,2017,None
+823,2,Other Vehicle,TOYOTA,PRIUS,2013,Moderate
+824,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+824,2,Other Vehicle,NISSAN,FRONTIER,2014,
+825,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+825,2,Other Vehicle,TOYOTA,TACOMA,,
+826,1,AV Test Vehicle,TOYT,HIGHLANDER,2019,None
+826,2,Other Vehicle,TOYOTA,COROLLA,,Minor
+827,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+828,1,AV Test Vehicle,TOYOTA,PRIUS,2022,Minor
+829,1,AV Test Vehicle,TOYOTA,Highlander,2017,Minor
+829,2,Other Vehicle,,,,
+830,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+831,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+832,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+832,2,Other Vehicle,MERCEDES,SPRINTER ,2024,
+833,1,AV Test Vehicle,TOYOTA,Highlander,2019,Severe
+834,1,AV Test Vehicle,ZOOX,SEDAN,2024,Minor
+834,2,Other Vehicle,,TOYOTA,,
+835,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+835,2,Other Vehicle,LINCOLN,MKX,2015,
+836,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+836,2,Other Vehicle,,,,
+837,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+838,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+838,2,Other Vehicle,FORD,ESCAPE,2008,
+839,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+839,2,Other Vehicle,LEXUS,RX,,
+840,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+840,2,Other Vehicle,VOLKSWAG,,,
+841,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+841,2,Other Vehicle,KIA,FORTE X,2015,
+842,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+842,2,Other Vehicle,PORSCHE,CAYENNE,2023,
+843,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+844,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+844,2,Other Vehicle,TOYOTA,TACOMA,,
+845,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,None
+846,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+846,2,Other Vehicle,MERCEDES-BENZ,E320,2004,
+847,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+847,2,Other Vehicle,TOYOTA,PRIUS,2014,
+848,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+848,2,Other Vehicle,HONDA,CIVIC EX,1997,
+849,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+849,2,Other Vehicle,MAZDA,UNKNOWN,0,
+850,1,AV Test Vehicle,TOYOTA,PRIUS,2022,Minor
+850,2,Other Vehicle,TOYOTA,,2011,
+851,1,AV Test Vehicle,HYUNDAI,IONIQ 5,2024,None
+851,2,Other Vehicle,,ROGUE,2025,Minor
+852,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+852,2,Other Vehicle,LEXUS,GS 350,2015,
+853,1,AV Test Vehicle,ZOOX,SEDAN,2026,Minor
+853,2,Other Vehicle,FORD,F-250,,
+854,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+854,2,Other Vehicle,TOYOTA,CAMRY,2020,
+855,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+856,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+857,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+857,2,Other Vehicle,LUCID,AIR TOURING,2025,
+858,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+858,2,Other Vehicle,NISSAN,VERSA,2012,Minor
+859,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Moderate
+859,2,Other Vehicle,VW,TIGUAN,2014,Moderate
+860,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+860,2,Other Vehicle,KIA,EV6,2022,Minor
+861,1,AV Test Vehicle,OHMIO,LIFT,2025,Minor
+861,2,Other Vehicle,FORD,FLEX,2015,Minor
+862,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+862,2,Other Vehicle,,,,
+863,1,AV Test Vehicle,TOYOTA,PRIUS,2022,Minor
+863,2,Other Vehicle,,,,
+864,1,AV Test Vehicle,HYUNDAI,IONIQ 5,2020,Severe
+864,2,Other Vehicle,ISUZU,,,
+865,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+865,2,Other Vehicle,FORD,F-150,2022,
+866,1,AV Test Vehicle,ZEEKR,CM1E,2025,None
+867,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+867,2,Other Vehicle,FORD,F150,2025,
+868,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,None
+868,2,Other Vehicle,NISSAN,PATHFINDER,2006,
+869,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+869,2,Other Vehicle,MINI COUNTRYMAN,,2014,
+870,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+870,2,Other Vehicle,PETERBILT 388,,2011,
+871,1,AV Test Vehicle,JAGUAR,I-PACE,2021,None
+871,2,Other Vehicle,HONDA ,CIVIC,2023,
+872,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+872,2,Other Vehicle,UNK,UNK,0,
+873,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+873,2,Other Vehicle,HONDA,ACCORD,2005,
+874,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+874,2,Other Vehicle,AUDI,Q3 QUATTRO,2022,
+875,1,AV Test Vehicle,TOYT,HIGHLANDER,2017,Minor
+875,2,Other Vehicle,LIME,E-SCOOTER,,
+875,3,Scooterist,,,,
+876,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+877,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+877,2,Other Vehicle,LEXUS,450H,2025,
+878,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+878,2,Other Vehicle,LINCOLN,MKT,2018,
+879,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+879,2,Other Vehicle,HONDA,ACCORD,2021,
+880,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+881,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+881,2,Other Vehicle,TOYOTA,COROLLA,2024,
+882,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+882,2,Other Vehicle,AUDI ,SQ5,2021,
+883,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+883,2,Other Vehicle,HONDA,FIT,2010,
+884,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+884,2,Other Vehicle,SCION,XA,2004,
+885,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+885,2,Other Vehicle,LEXUS,ES 300H,2024,
+886,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+886,2,Other Vehicle,RAM,2500,2014,
+887,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+887,2,Other Vehicle,KIA,SPORTAGE,2025,
+888,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+889,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,None
+889,2,Other Vehicle,TESLA,3,,Minor
+890,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+890,2,Other Vehicle,FORD,F-250,2021,
+891,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+891,2,Other Vehicle,TOYOTA,HIGHLANDER,2024,
+892,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+892,2,Other Vehicle,SUBARU,CROSSTREK,0,
+893,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+893,2,Other Vehicle,INFINITI,Q50,2020,
+894,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+895,1,AV Test Vehicle,CHRYSLER,PACIFICA,2020,Minor
+895,2,Other Vehicle,,,,
+896,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+896,2,Other Vehicle,TOYOTA,C-HR,2019,Minor
+897,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+897,2,Other Vehicle,TOYOTA,SIENNA,2008,
+898,1,AV Test Vehicle,ZOOX,SEDAN,2026,Minor
+898,2,Other Vehicle,,U-HAUL,,
+899,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+899,2,Other Vehicle,CHEVROLET,MALIBU LT,2020,
+900,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+900,2,Other Vehicle,CHEVROLET,4500 HD LCF,2020,
+901,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+901,2,Other Vehicle,TESLA,MODEL 3,2025,
+902,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+902,2,Other Vehicle,,,,
+903,1,AV Test Vehicle,ZOOX,SEDAN,2026,Minor
+903,2,Other Vehicle,,,0,
+904,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+904,2,Other Vehicle,MERCEDES,GLC 300,2016,
+905,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+905,2,Other Vehicle,TOYOTA,TACOMA,2024,Minor
+906,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+906,2,Other Vehicle,MERCEDES,E320,2003,
+907,1,AV Test Vehicle,ZOOX,AV,2026,Minor
+907,2,Other Vehicle,FORD,,,
+908,1,AV Test Vehicle,ZOOX,AV,2026,Moderate
+908,2,Other Vehicle,FORD,,1999,
+909,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+909,2,Other Vehicle,HONDA,CIVIC,1999,
+910,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+911,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+911,2,Other Vehicle,HYUNDAI,ELANTRA GT,2013,
+912,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+913,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+913,2,Other Vehicle,Chevrolet,Bolt EUV,2023,
+914,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+914,2,Other Vehicle,FORD,E-450,2017,
+915,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+915,2,Other Vehicle,BMW,328I,2010,
+916,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+916,2,Other Vehicle,CHEVROLET,BLAZER LT,2019,
+917,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Moderate
+918,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+918,2,Other Vehicle,RAM,PROMASTER 3500,2014,
+919,1,AV Test Vehicle,HYUNDAI,IONIQ 5,2020,Minor
+919,2,Other Vehicle,FREIGHTLINER,,,
+920,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+920,2,Other Vehicle,TOYOTA,TACOMA,2017,
+921,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+921,2,Other Vehicle,BMW,X6,2015,
+922,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+922,2,Other Vehicle,HONDA,CIVIC,2019,
+923,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+923,2,Other Vehicle,TOYOTA,RAV 4,2015,
+924,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+924,2,Other Vehicle,CHEVROLET,TRAILBLAZER,2023,
+925,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Moderate
+925,2,Other Vehicle,AUDI,E-TRON,,
+926,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Severe
+926,2,Other Vehicle,TOYOTA,PRIUS,2009,
+926,3,Other Vehicle,,,,
+926,4,Other Vehicle,,,,
+926,5,Other Vehicle,,,,
+926,6,Other Vehicle,,,,
+927,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+927,2,Other Vehicle,TOYOTA,RAV4,2020,
+928,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+928,2,Other Vehicle,TOYOTA,HIGHLANDER,2013,
+929,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+929,2,Other Vehicle,FORD,ESCAPE,2011,
+930,1,AV Test Vehicle,ZOOX,SEDAN,2026,Moderate
+930,2,Other Vehicle,Cadillac ,Deville,,
+931,1,AV Test Vehicle,ZOOX,SEDAN,2026,Minor
+931,2,Other Vehicle,HONDA,ACCORD,2015,
+932,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+933,1,AV Test Vehicle,Zoox,SEDAN,2026,Minor
+933,2,Other Vehicle,,,,
+934,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+934,2,Other Vehicle,,UNK,,
+935,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+935,2,Other Vehicle,HONDA,CROSSTOUR,2014,
+936,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+936,2,Other Vehicle,INFINITI,G35,2003,
+937,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+937,2,Other Vehicle,,RAM CARGO VAN,,
+938,1,AV Test Vehicle,ZOOX,AV,2026,Minor
+938,2,Other Vehicle,,Scion xB,,
+939,1,AV Test Vehicle,ZOOX,AV,2023,
+939,2,Other Vehicle,Toyota,RAV4,2024,
+940,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+940,2,Other Vehicle,LEXUS,CT,2011,
+941,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+941,2,Other Vehicle,Subaru ,Impreza,2020,
+942,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Moderate
+942,2,Other Vehicle,FORD,FUSION,2017,
+943,1,AV Test Vehicle,TOYT,HIGHLANDER,2019,Severe
+943,2,Other Vehicle,JEEP,WRANGLER,,
+944,1,AV Test Vehicle,ZOOX,AV,2026,Minor
+944,2,Other Vehicle,TOYOTA,SIENNA,2023,
+945,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+945,2,Other Vehicle,TOYOTA,RAV4,2006,
+946,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+946,2,Other Vehicle,TOYOTA,TACOMA,2009,
+947,1,AV Test Vehicle,ZEEKR,CM1E,2025,Minor
+947,2,Other Vehicle,,UNK,,
+948,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+948,2,Other Vehicle,,UNK,,
+949,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+949,2,Other Vehicle,,UNK,,
+950,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+950,2,Other Vehicle,Tesla,Model Y,2024,
+951,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+951,2,Other Vehicle,MAZDA,3,2017,
+952,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+952,2,Other Vehicle,GMC,SIERRA 1500 DENALI,2021,
+953,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+953,2,Other Vehicle,,MODEL X,2026,
+954,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+954,2,Other Vehicle,MERCEDES BENZ,GLA 250,2014,
+955,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Moderate
+955,2,Other Vehicle,JEEP,GRAND CHEROKEE,2019,
+956,1,AV Test Vehicle,TOYT,HIGHLANDER,2019,None
+956,2,Other Vehicle,HONDA,PILOT,2022,
+957,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Minor
+957,2,Other Vehicle,TESLA,S,,
+958,1,AV Test Vehicle,ZOOX,SEDAN,2026,Minor
+958,2,Other Vehicle,FORD,TRANSIT VAN,2013,
+959,1,AV Test Vehicle,ZOOX,AV,2026,None
+959,2,Other Vehicle,TOYOTA,CAMRY,2020,
+960,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+960,2,Other Vehicle,Mercedes-Benz,,,
+961,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+961,2,Other Vehicle,HONDA,PILOT,2006,
+962,1,AV Test Vehicle,JAGUAR,I-PACE,2024,None
+962,2,Other Vehicle,JEEP,Grand Cherokee,2011,
+963,1,AV Test Vehicle,ZOOX,AV,2026,Minor
+963,2,Other Vehicle,Mitsubishi ,Eclipse,2007,
+964,1,AV Test Vehicle,Zoox,AV,2023,Minor
+964,2,Other Vehicle,KIA,NIRO,2019,
+965,1,AV Test Vehicle,TOYT,HIGHLANDER,2019,Minor
+965,2,Other Vehicle,Toyota ,Prius,2007,
+966,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+966,2,Other Vehicle,Freightliner ,M2,2025,
+967,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2017,Moderate
+967,2,Other Vehicle,Toyota,Tacoma,,
+968,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+968,2,Other Vehicle,MAZDA,MAZDA3,2015,
+969,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+969,2,Other Vehicle,PTRB,GG,2018,
+970,1,AV Test Vehicle,NISSAN,ARIYA,2024,Minor
+970,2,Other Vehicle,CHEVY,COLORADO,2012,
+971,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+971,2,Other Vehicle,JEEP,WRANGLER,2015,
+972,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+972,2,Other Vehicle,Ford ,F-150,1996,
+973,1,AV Test Vehicle,TOYOTA,PRIUS,2022,Minor
+973,2,Other Vehicle,Harley Davidson ,Softail Delux,2016,
+974,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+974,2,Other Vehicle,Mercedes,Benz,2019,
+975,1,AV Test Vehicle,ZOOX,AV,2026,Minor
+975,2,Other Vehicle,TOYOTA,PRIUS,,
+976,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+976,2,Other Vehicle,Nissan,Rogue,2014,
+977,1,AV Test Vehicle,JAGUAR,I-PACE,2021,Minor
+978,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+978,2,Other Vehicle,,UNK,0,
+979,1,AV Test Vehicle,TOYOTA,HIGHLANDER,2019,Minor
+979,2,Other Vehicle,Volkswagen ,Passat,2014,
+980,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Moderate
+980,2,Other Vehicle,Hyundai ,Elantra,2016,
+980,3,Other Vehicle,,,,
+981,1,AV Test Vehicle,ZOOX,AV,2026,Minor
+981,2,Other Vehicle,Chevrolet,Colorodo,,
+982,1,AV Test Vehicle,JAGUAR,I-PACE,2024,Minor
+982,2,Other Vehicle,Nissan ,Altima,,
+983,1,AV Test Vehicle,ZEEKR,CM1E RT,2025,Minor
+983,2,Other Vehicle,Infiniti ,G35,,

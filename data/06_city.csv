@@ -1,0 +1,47 @@
+﻿CityID,CountyID,CityName
+1,1,Alameda
+2,10,Belmont
+3,3,Beverly Hills
+4,10,Brisbane
+5,10,Burlingame
+6,1,Castro Valley
+7,3,Commerce
+8,2,Crockett
+9,3,Culver City
+10,11,Cupertino
+11,10,Daly City
+12,1,Emeryville
+13,10,Foster City
+14,1,Fremont
+15,3,Gardena
+16,3,Hawthorne
+17,3,Inglewood
+18,5,Irvine
+19,1,Livermore
+20,3,Long Beach
+21,11,Los Altos
+22,3,Los Angeles
+23,3,Marina Del Rey
+24,2,Martinez
+25,10,Menlo Park
+26,11,Milpitas
+27,11,Mountain View
+28,1,Oakland
+29,11,Palo Alto
+30,3,Playa Vista
+31,10,Redwood City
+32,6,Riverside
+33,7,San Bernardino
+34,10,San Bruno
+35,8,San Diego
+36,9,San Francisco
+37,11,San Jose
+38,10,San Mateo
+39,11,Santa Clara
+40,3,Santa Fe Springs
+41,3,Santa Monica
+42,4,Sausalito
+43,10,South San Francisco
+44,11,Stanford
+45,11,Sunnyvale
+46,3,Venice

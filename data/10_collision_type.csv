@@ -1,0 +1,11 @@
+﻿CollisionTypeID,CollisionTypeName
+1,Head-On
+2,Side Swipe
+3,Rear End
+4,Broadside
+5,Hit Object
+6,Overturned
+7,Vehicle/Pedestrian
+8,Vehicle/Bicycle
+9,Other
+10,Not Stated

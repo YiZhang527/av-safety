@@ -1,0 +1,14 @@
+﻿MovementTypeID,MovementName
+1,Moving
+2,Stopped
+3,Backing
+4,Entering Traffic
+5,Lane Change
+6,Left Turn
+7,Merging
+8,Parked
+9,Parking Maneuver
+10,Passing
+11,Right Turn
+12,Slowing/Stopping
+13,Traveling Wrong Way
