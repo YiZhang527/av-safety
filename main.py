@@ -3,6 +3,7 @@ import psycopg
 from psycopg.rows import dict_row
 from dotenv import load_dotenv
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 
 load_dotenv()
 DATABASE_URL = os.environ["DATABASE_URL"]
@@ -10,6 +11,12 @@ DATABASE_URL = os.environ["DATABASE_URL"]
 app = FastAPI(
     title="AV Safety API",
     description="California DMV autonomous vehicle testing and collision data",
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["GET"],
 )
 
 def fetch_all(sql, params=()):
