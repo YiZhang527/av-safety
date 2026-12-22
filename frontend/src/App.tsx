@@ -7,6 +7,7 @@ import {
   XAxis,
   YAxis,
   Tooltip,
+  Legend,
   CartesianGrid,
   LabelList,
   ResponsiveContainer,
@@ -34,6 +35,12 @@ type YearCount = {
   incident_count: number;
 };
 
+type MovementCount = {
+  movement: string;
+  av_vehicle: number;
+  other_vehicle: number;
+};
+
 const MILE_OPTIONS = [0, 100000, 1000000];
 const TICK = { fontSize: 11 };
 const CURSOR = { fill: "#f3f4f6" };
@@ -56,7 +63,10 @@ function useApi<T>(path: string) {
     setLoading(true);
     setError(false);
     fetch(`${API_URL}${path}`)
-      .then((res) => res.json())
+      .then((res) => {
+        if (!res.ok) throw new Error(`Request failed: ${res.status}`);
+        return res.json();
+      })
       .then((json) => setData(json))
       .catch(() => setError(true))
       .finally(() => setLoading(false));
@@ -80,9 +90,26 @@ function Status({ loading, error }: { loading: boolean; error: boolean }) {
   return null;
 }
 
-function CategoryChart({ title, path }: { title: string; path: string }) {
+function CategoryChart({
+  title,
+  path,
+  note,
+  showPercent = false,
+}: {
+  title: string;
+  path: string;
+  note: string;
+  showPercent?: boolean;
+}) {
   const { data, loading, error } = useApi<CategoryCount>(path);
   const rows = data.filter((d) => d.incident_count > 0);
+  const total = rows.reduce((sum, d) => sum + d.incident_count, 0);
+
+  function formatLabel(value: unknown) {
+    const count = Number(value);
+    if (!showPercent || total === 0) return formatWhole(count);
+    return `${formatWhole(count)} (${Math.round((count / total) * 100)}%)`;
+  }
 
   return (
     <section className="card">
@@ -91,18 +118,52 @@ function CategoryChart({ title, path }: { title: string; path: string }) {
       </div>
       <Status loading={loading} error={error} />
       {!loading && !error && (
-        <div className="chart">
-          <ResponsiveContainer width="100%" height="100%">
-            <BarChart data={rows} layout="vertical" margin={{ right: 32 }}>
-              <XAxis type="number" tick={TICK} tickFormatter={formatCompact} />
-              <YAxis type="category" dataKey="category" width={120} tick={TICK} interval={0} />
-              <Tooltip formatter={formatWhole} cursor={CURSOR} />
-              <Bar dataKey="incident_count" name="Collisions" fill="#0ea5e9">
-                <LabelList dataKey="incident_count" position="right" fontSize={11} formatter={formatWhole} />
-              </Bar>
-            </BarChart>
-          </ResponsiveContainer>
-        </div>
+        <>
+          <div className="chart">
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart data={rows} layout="vertical" margin={{ right: 64 }}>
+                <XAxis type="number" tick={TICK} tickFormatter={formatCompact} />
+                <YAxis type="category" dataKey="category" width={100} tick={TICK} interval={0} />
+                <Tooltip formatter={formatWhole} cursor={CURSOR} />
+                <Bar dataKey="incident_count" name="Collisions" fill="#0ea5e9">
+                  <LabelList dataKey="incident_count" position="right" fontSize={11} formatter={formatLabel} />
+                </Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+          <p className="note">{note}</p>
+        </>
+      )}
+    </section>
+  );
+}
+
+function MovementChart() {
+  const { data, loading, error } = useApi<MovementCount>("/incidents/party-movement");
+  const rows = [...data].sort((a, b) => b.av_vehicle - a.av_vehicle);
+
+  return (
+    <section className="card">
+      <div className="card-header">
+        <h2>What Each Vehicle Was Doing</h2>
+      </div>
+      <Status loading={loading} error={error} />
+      {!loading && !error && (
+        <>
+          <div className="chart">
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart data={rows} layout="vertical" margin={{ right: 32 }}>
+                <XAxis type="number" tick={TICK} tickFormatter={formatCompact} />
+                <YAxis type="category" dataKey="movement" width={100} tick={TICK} interval={0} />
+                <Tooltip formatter={formatWhole} cursor={CURSOR} />
+                <Legend wrapperStyle={{ fontSize: 11 }} />
+                <Bar dataKey="av_vehicle" name="AV test vehicle" fill="#4f46e5" />
+                <Bar dataKey="other_vehicle" name="Other vehicle" fill="#f97316" />
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+          <p className="note">Movement at the moment of collision. The data does not assign fault.</p>
+        </>
       )}
     </section>
   );
@@ -206,9 +267,18 @@ function App() {
           )}
         </section>
 
-        <CategoryChart title="Collisions by Weather" path="/incidents/by-weather" />
-        <CategoryChart title="Collisions by Road Condition" path="/incidents/by-road-condition" />
-        <CategoryChart title="Collisions by Collision Type" path="/incidents/by-collision-type" />
+        <CategoryChart
+          title="Collisions by Driving Mode"
+          path="/incidents/by-av-mode"
+          note="Whether the AV's self-driving system or the safety driver was in control."
+          showPercent
+        />
+        <MovementChart />
+        <CategoryChart
+          title="Collisions by Collision Type"
+          path="/incidents/by-collision-type"
+          note="Rear-end collisions are the most common type."
+        />
       </div>
     </main>
   );
