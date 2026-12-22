@@ -1,0 +1,13 @@
+name: Keep API awake
+
+on:
+  schedule:
+    - cron: "*/14 13-23,0-5 * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping API
+        run: curl --fail --silent --show-error --max-time 120 https://av-safety.onrender.com/incidents/by-year
