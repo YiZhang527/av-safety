@@ -121,7 +121,7 @@ function CategoryChart({
         <>
           <div className="chart">
             <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={rows} layout="vertical" margin={{ right: 64 }}>
+              <BarChart data={rows} layout="vertical" margin={{ right: showPercent ? 96 : 32 }}>
                 <XAxis type="number" tick={TICK} tickFormatter={formatCompact} />
                 <YAxis type="category" dataKey="category" width={100} tick={TICK} interval={0} />
                 <Tooltip formatter={formatWhole} cursor={CURSOR} />
