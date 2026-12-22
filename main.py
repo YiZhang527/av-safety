@@ -82,3 +82,30 @@ def incidents_by_year():
         ORDER BY year
         """
     )
+
+@app.get("/incidents/by-av-mode")
+def incidents_by_av_mode():
+    return fetch_all(
+        """
+        SELECT av_mode AS category, COUNT(*) AS incident_count
+        FROM incident
+        WHERE av_mode IS NOT NULL
+        GROUP BY av_mode
+        ORDER BY incident_count DESC
+        """
+    )
+
+@app.get("/incidents/party-movement")
+def incidents_party_movement():
+    return fetch_all(
+        """
+        SELECT
+            movement_name AS movement,
+            COALESCE(SUM(occurrence_count) FILTER (WHERE party_type = 'AV Test Vehicle'), 0)::INT AS av_vehicle,
+            COALESCE(SUM(occurrence_count) FILTER (WHERE party_type = 'Other Vehicle'), 0)::INT AS other_vehicle
+        FROM vw_party_movement_by_role
+        GROUP BY movement_name
+        ORDER BY SUM(occurrence_count) DESC
+        LIMIT 6
+        """
+    )
